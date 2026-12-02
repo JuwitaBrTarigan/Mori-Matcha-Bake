@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mori Matcha & Bake - Katalog Produk UMKM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigasi Cepat -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Mori Matcha & Bake</a>
+      <div class="nav-links">
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#katalog">Katalog Menu (20)</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header Utama -->
+  <header>
+    <div class="container">
+      <h1 id="judul-usaha">Mori Matcha & Bake</h1>
+      <p class="tagline">Sajian matcha autentik dari Uji, Jepang dan pastry panggang segar setiap pagi.</p>
+      <div class="info-usaha">
+        <span>📍 Jl. Melati No. 18, Medan</span>
+        <span>🕒 Buka Setiap Hari: 08.00 – 21.00 WIB</span>
+        <span>🛵 Dine-in • Takeaway • Delivery</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Bagian Tentang Kami -->
+    <section id="tentang" class="profil-singkat">
+      <h2>Tentang Mori Matcha & Bake</h2>
+      <p>
+        Berdiri sejak tahun 2024 di Medan, <strong>Mori Matcha & Bake</strong> lahir dari kecintaan kami terhadap 
+        kualitas teh hijau autentik Jepang dan seni pembuatan roti artisanal. Nama <em>"Mori"</em> yang berarti 
+        hutan mencerminkan komitmen kami untuk selalu menghadirkan cita rasa alami yang menenangkan dalam setiap tegukan 
+        dan gigitan.
+      </p>
+      <p>
+        Kami menggunakan bubuk matcha pilihan yang diimpor langsung dari perkebunan teh <strong>Uji, Kyoto</strong>, 
+        serta memanggang seluruh adonan pastry dan kue segar setiap pukul 05.00 pagi menggunakan mentega murni 
+        (<em>100% pure butter</em>) tanpa bahan pengawet maupun perisa buatan.
+      </p>
+
+      <div class="keunggulan-grid">
+        <div class="keunggulan-item">
+          <h3>🍵 Ceremonial Uji Matcha</h3>
+          <p>Warna hijau pekat alami dengan rasa umami lembut dan tidak pahit.</p>
+        </div>
+        <div class="keunggulan-item">
+          <h3>🥐 Freshly Baked Daily</h3>
+          <p>Seluruh pastry dan cake dipanggang segar setiap pagi di dapur kami.</p>
+        </div>
+        <div class="keunggulan-item">
+          <h3>🌿 100% Bahan Alami</h3>
+          <p>Tanpa pengawet, menggunakan susu segar dan gula aren organik pilihan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Katalog Produk -->
+    <section id="katalog" class="katalog">
+      <div class="katalog-header">
+        <h2>Katalog Produk</h2>
+        <p class="petunjuk-klik">💡 Klik pada gambar menu mana saja untuk memesan.</p>
+      </div>
+      
+      <!-- Tombol Filter Kategori -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-kategori="semua">Semua Produk (20)</button>
+        <button class="filter-btn" data-kategori="minuman">Minuman Matcha (10)</button>
+        <button class="filter-btn" data-kategori="pastry">Pastry & Dessert (10)</button>
+      </div>
+
+      <!-- Daftar 20 Produk -->
+      <div class="produk-grid">
+        <!-- 10 MINUMAN MATCHA -->
+        <article class="produk-card" data-kategori="minuman" data-nama="Iced Strawberry Matcha" data-harga="28000" data-deskripsi="Perpaduan selai stroberi segar buatan sendiri, susu dingin creamy, dan lapisan matcha Uji premium." data-gambar="assets/Iced Strawberry Matcha.jpg">
+          <img src="assets/Iced Strawberry Matcha.jpg" alt="Iced Strawberry Matcha">
+          <div class="produk-info">
+            <span class="badge">Minuman Matcha</span>
+            <h3>Iced Strawberry Matcha</h3>
+            <p>Perpaduan selai stroberi segar, susu dingin, dan lapisan matcha premium.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 28.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="minuman" data-nama="Ceremonial Matcha Latte" data-harga="26000" data-deskripsi="Matcha murni berkualitas tinggi dari Uji, Jepang dengan rasa umami lembut dan tekstur susu creamy." data-gambar="assets/Ceremonial Matcha Latte.jpg">
+          <img src="assets/Ceremonial Matcha Latte.jpg" alt="Ceremonial Matcha Latte">
+          <div class="produk-info">
+            <span class="badge">Minuman Matcha</span>
+            <h3>Ceremonial Matcha Latte</h3>
+            <p>Matcha murni berkualitas tinggi dengan rasa umami lembut dan tekstur creamy.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 26.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="minuman" data-nama="Matcha Espresso Fusion" data-harga="30000" data-deskripsi="Kombinasi tiga lapis cantik antara susu segar creamy, ceremonial matcha Uji, dan satu shot espresso." data-gambar="assets/Matcha Espresso Fusion.jpg">
+          <img src="assets/Matcha Espresso Fusion.jpg" alt="Matcha Espresso Fusion">
+          <div class="produk-info">
+            <span class="badge">Minuman Matcha</span>
+            <h3>Matcha Espresso Fusion</h3>
+            <p>Kombinasi tiga lapis antara susu creamy, matcha Uji, dan satu shot espresso.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 30.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="minuman" data-nama="Yuzu Matcha Sparkling" data-harga="29000" data-deskripsi="Kesegaran ekstrak jeruk yuzu Jepang berpadu dengan air soda dingin dan lapisan matcha pekat." data-gambar="assets/Yuzu Matcha Sparkling.jpg">
+          <img src="assets/Yuzu Matcha Sparkling.jpg" alt="Yuzu Matcha Sparkling">
+          <div class="produk-info">
+            <span class="badge">Minuman Matcha</span>
+            <h3>Yuzu Matcha Sparkling</h3>
+            <p>Kesegaran jeruk yuzu Jepang berpadu dengan soda ringan dan lapisan matcha dingin.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 29.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="minuman" data-nama="Mango Matcha Latte" data-harga="30000" data-deskripsi="Lapisan pure mangga harum manis segar, susu dingin, dan matcha Uji di bagian atasnya." data-gambar="assets/Mango Matcha Latte.jpg">
+          <img src="assets/Mango Matcha Latte.jpg" alt="Mango Matcha Latte">
+          <div class="produk-info">
+            <span class="badge">Minuman Matcha</span>
+            <h3>Mango Matcha Latte</h3>
+            <p>Lapisan pure mangga harum manis, susu dingin, dan matcha Uji di atasnya.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 30.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="minuman" data-nama="Banana Pudding Matcha" data-harga="32000" data-deskripsi="Matcha latte dingin dengan krim puding pisang lembut buatan rumah dan taburan remahan biskuit." data-gambar="assets/Banana Pudding Matcha.jpg">
+          <img src="assets/Banana Pudding Matcha.jpg" alt="Banana Pudding Matcha">
+          <div class="produk-info">
+            <span class="badge">Minuman Matcha</span>
+            <h3>Banana Pudding Matcha</h3>
+            <p>Matcha latte dingin dengan krim puding pisang lembut dan remahan biskuit.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 32.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="minuman" data-nama="Black Sesame Matcha Latte" data-harga="31000" data-deskripsi="Perpaduan pasta wijen hitam panggang yang gurih aromatik dengan susu segar dan matcha Uji." data-gambar="assets/Black Sesame Matcha Latte.jpg">
+          <img src="assets/Black Sesame Matcha Latte.jpg" alt="Black Sesame Matcha Latte">
+          <div class="produk-info">
+            <span class="badge">Minuman Matcha</span>
+            <h3>Black Sesame Matcha Latte</h3>
+            <p>Perpaduan pasta wijen hitam panggang yang gurih dengan susu dan matcha.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 31.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="minuman" data-nama="Ube Matcha Cloud" data-harga="31000" data-deskripsi="Susu ubi ungu manis lembut dengan busa krim matcha pekat (matcha cold foam) di atasnya." data-gambar="assets/Ube Matcha Cloud.jpg">
+          <img src="assets/Ube Matcha Cloud.jpg" alt="Ube Matcha Cloud">
+          <div class="produk-info">
+            <span class="badge">Minuman Matcha</span>
+            <h3>Ube Matcha Cloud</h3>
+            <p>Susu ubi ungu lembut dengan busa krim matcha pekat di bagian atasnya.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 31.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="minuman" data-nama="Matcha Einspanner" data-harga="32000" data-deskripsi="Matcha dingin klasik dengan lapisan krim kocok manis tebal dan lembut ala kafe Korea." data-gambar="assets/Matcha Einspanner.jpg">
+          <img src="assets/Matcha Einspanner.jpg" alt="Matcha Einspanner">
+          <div class="produk-info">
+            <span class="badge">Minuman Matcha</span>
+            <h3>Matcha Einspanner</h3>
+            <p>Matcha dingin klasik dengan lapisan krim kocok manis tebal ala kafe Korea.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 32.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="minuman" data-nama="Blueberry Cream Matcha" data-harga="30000" data-deskripsi="Kompot buah bluberi segar yang dipadukan dengan susu dingin dan ceremonial matcha." data-gambar="assets/Blueberry Cream Matcha.jpg">
+          <img src="assets/Blueberry Cream Matcha.jpg" alt="Blueberry Cream Matcha">
+          <div class="produk-info">
+            <span class="badge">Minuman Matcha</span>
+            <h3>Blueberry Cream Matcha</h3>
+            <p>Kompot buah bluberi segar yang dipadukan dengan susu dan ceremonial matcha.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 30.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10 PASTRY & DESSERT -->
+        <article class="produk-card" data-kategori="pastry" data-nama="Almond Butter Croissant" data-harga="25000" data-deskripsi="Croissant renyah berlapis mentega murni dengan isian krim almon manis dan taburan almon panggang." data-gambar="assets/Almond Butter Croissant.jpg">
+          <img src="assets/Almond Butter Croissant.jpg" alt="Almond Butter Croissant">
+          <div class="produk-info">
+            <span class="badge">Pastry & Dessert</span>
+            <h3>Almond Butter Croissant</h3>
+            <p>Croissant renyah berlapis mentega dengan isian krim almon dan almon panggang.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 25.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="pastry" data-nama="Burnt Basque Cheesecake" data-harga="32000" data-deskripsi="Kue keju panggang karamel khas Spanyol dengan sentuhan matcha dan bagian dalam yang lumer." data-gambar="assets/Burnt Basque Cheesecake.jpg">
+          <img src="assets/Burnt Basque Cheesecake.jpg" alt="Burnt Basque Cheesecake">
+          <div class="produk-info">
+            <span class="badge">Pastry & Dessert</span>
+            <h3>Burnt Basque Cheesecake</h3>
+            <p>Kue keju panggang karamel dengan sentuhan matcha dan bagian dalam yang lumer.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 32.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="pastry" data-nama="Cinnamon Roll Glaze" data-harga="24000" data-deskripsi="Roti gulung kayu manis yang empuk dengan lapisan krim keju vanila manis di atasnya." data-gambar="assets/Cinnamon Roll Glaze.jpg">
+          <img src="assets/Cinnamon Roll Glaze.jpg" alt="Cinnamon Roll Glaze">
+          <div class="produk-info">
+            <span class="badge">Pastry & Dessert</span>
+            <h3>Cinnamon Roll Glaze</h3>
+            <p>Roti gulung kayu manis yang empuk dengan lapisan krim keju vanila manis.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 24.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="pastry" data-nama="Matcha Mille Crepes" data-harga="34000" data-deskripsi="20 lapisan crepe tipis lembut yang disusun dengan krim pastry matcha dan taburan bubuk Uji." data-gambar="assets/Matcha Mille Crepes.jpg">
+          <img src="assets/Matcha Mille Crepes.jpg" alt="Matcha Mille Crepes">
+          <div class="produk-info">
+            <span class="badge">Pastry & Dessert</span>
+            <h3>Matcha Mille Crepes</h3>
+            <p>20 lapisan crepe tipis lembut dengan krim pastry matcha dan taburan bubuk Uji.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 34.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="pastry" data-nama="Matcha Soft Cookies" data-harga="18000" data-deskripsi="Kukis lembut panggang dengan rasa matcha pekat dan lelehan potongan cokelat putih di dalam." data-gambar="assets/Matcha Soft Cookies.jpg">
+          <img src="assets/Matcha Soft Cookies.jpg" alt="Matcha Soft Cookies">
+          <div class="produk-info">
+            <span class="badge">Pastry & Dessert</span>
+            <h3>Matcha Soft Cookies</h3>
+            <p>Kukis lembut rasa matcha pekat dengan lelehan cokelat putih di bagian dalam.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 18.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="pastry" data-nama="Fudgy Dark Choco Brownies" data-harga="22000" data-deskripsi="Brownies panggang padat dengan lapisan atas mengilap (shiny crust) dan cokelat hitam lumer." data-gambar="assets/Fudgy Dark Choco Brownies.jpg">
+          <img src="assets/Fudgy Dark Choco Brownies.jpg" alt="Fudgy Dark Choco Brownies">
+          <div class="produk-info">
+            <span class="badge">Pastry & Dessert</span>
+            <h3>Fudgy Dark Choco Brownies</h3>
+            <p>Brownies panggang padat dengan lapisan atas mengilap dan cokelat hitam lumer.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 22.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="pastry" data-nama="Matcha Swiss Roll Cake" data-harga="28000" data-deskripsi="Bolu gulung matcha Jepang yang sangat lembut dengan isian krim susu segar dingin di tengahnya." data-gambar="assets/Matcha Swiss Roll Cake.jpg">
+          <img src="assets/Matcha Swiss Roll Cake.jpg" alt="Matcha Swiss Roll Cake">
+          <div class="produk-info">
+            <span class="badge">Pastry & Dessert</span>
+            <h3>Matcha Swiss Roll Cake</h3>
+            <p>Bolu gulung matcha lembut dengan isian krim susu segar dingin di tengahnya.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 28.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="pastry" data-nama="Hojicha Panna Cotta" data-harga="25000" data-deskripsi="Puding susu lembut khas Italia dengan infusi aroma teh hijau panggang Hojicha yang menenangkan." data-gambar="assets/Hojicha Panna Cotta.jpg">
+          <img src="assets/Hojicha Panna Cotta.jpg" alt="Hojicha Panna Cotta">
+          <div class="produk-info">
+            <span class="badge">Pastry & Dessert</span>
+            <h3>Hojicha Panna Cotta</h3>
+            <p>Puding susu lembut khas Italia dengan aroma teh hijau panggang Hojicha.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 25.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="pastry" data-nama="Garlic Cream Cheese Bun" data-harga="23000" data-deskripsi="Roti lembut ala Korea berisi krim keju gurih manis yang disiram saus mentega bawang harum." data-gambar="assets/Garlic Cream Cheese Bun.jpg">
+          <img src="assets/Garlic Cream Cheese Bun.jpg" alt="Garlic Cream Cheese Bun">
+          <div class="produk-info">
+            <span class="badge">Pastry & Dessert</span>
+            <h3>Garlic Cream Cheese Bun</h3>
+            <p>Roti lembut Korea isi krim keju gurih yang disiram saus mentega bawang harum.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 23.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="produk-card" data-kategori="pastry" data-nama="Matcha Nama Chocolate Tart" data-harga="30000" data-deskripsi="Tart cokelat matcha lembut lumer di mulut dengan kulit pai renyah dan taburan bubuk Uji." data-gambar="assets/Matcha Nama Chocolate Tart.jpg">
+          <img src="assets/Matcha Nama Chocolate Tart.jpg" alt="Matcha Nama Chocolate Tart">
+          <div class="produk-info">
+            <span class="badge">Pastry & Dessert</span>
+            <h3>Matcha Nama Chocolate Tart</h3>
+            <p>Tart cokelat matcha lembut lumer di mulut dengan kulit pai renyah.</p>
+            <div class="card-footer">
+              <span class="harga">Rp 30.000</span>
+              <button class="btn-pesan">Pesan</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Popup Pemesanan Produk -->
+  <div id="modal-pesan" class="modal">
+    <div class="modal-content">
+      <span class="tutup-modal">&times;</span>
+      <div class="modal-body">
+        <img id="modal-gambar" src="" alt="Foto Produk">
+        <div class="modal-detail">
+          <h3 id="modal-nama">Nama Produk</h3>
+          <p id="modal-harga" class="harga">Rp 0</p>
+          <p id="modal-deskripsi" class="modal-desc">Deskripsi produk</p>
+
+          <div class="form-grup">
+            <label for="input-pemesan">Nama Pemesan:</label>
+            <input type="text" id="input-pemesan" placeholder="Masukkan nama kamu...">
+          </div>
+
+          <div class="form-grup">
+            <label for="input-jumlah">Jumlah Pesanan:</label>
+            <input type="number" id="input-jumlah" value="1" min="1" max="50">
+          </div>
+
+          <div class="form-grup">
+            <label for="input-catatan">Catatan Tambahan (Opsional):</label>
+            <input type="text" id="input-catatan" placeholder="Contoh: Less sugar, extra ice, bungkus terpisah...">
+          </div>
+
+          <div class="total-bayar">
+            Total Pembayaran: <strong id="modal-total">Rp 0</strong>
+          </div>
+
+          <button id="btn-konfirmasi-pesan" class="btn-kirim-wa">Konfirmasi Pesanan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Mori Matcha & Bake. Katalog Produk UMKM Medan.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
